@@ -11,7 +11,7 @@ showHero: false # see note in guides/vail-zoomer-zoom-setup.md
 
 {{< alert "circle-info" >}}
 **Update, October 2026:** Morse Code Jeopardy is now played online inside the
-[CW Trainer](/cw-trainer/?tab=jeopardy), and Zoom is no longer needed. Everyone
+CW Trainer, and Zoom is no longer needed. Everyone
 joins a room from their own device, hears each clue at their own speed,
 answers with their own key and chats in the game. You can also host a game
 and play on your own. The categories are now Numbers, Call Signs, Names,
@@ -32,9 +32,9 @@ Then comes the moment every group knows too well. The host unmutes and asks,
 Silence. A dozen video squares, and not one idea among them.
 
 After enough of those silences, I decided our sessions needed something new.
-So I built a fun tool for our Zoom practice: **[Morse Code
-Jeopardy](/cw-trainer/?tab=jeopardy)**, a free, browser-based game show
-for CW groups. It's now part of the [CW Trainer](/cw-trainer/?tab=icr).
+So I built a fun tool for our Zoom practice: **Morse Code
+Jeopardy**, a free, browser-based game show
+for CW groups. It's now part of the CW Trainer.
 
 ![Morse Code Jeopardy mid-game: some tiles solved, one Daily Double showing, and a Q-Signals tile in play](/img/blog/morse-code-jeopardy/01-morse-code-jeopardy-board.png)
 
@@ -110,7 +110,7 @@ for the same reason.
 The game is built to be run by one host and screen-shared to the group, so
 it's designed for a desktop or laptop browser, not a phone. To host:
 
-1. Open [Morse Code Jeopardy](/cw-trainer/?tab=jeopardy) in a browser
+1. Open Morse Code Jeopardy in a browser
    window.
 2. In Zoom, click **Share Screen** and pick just that browser window.
 3. Turn on **Share Sound** before you click Share. **If you skip this step,
@@ -124,9 +124,9 @@ it and brag to your group.
 ## Give it a try
 
 Morse Code Jeopardy is free, runs in your browser with nothing to install,
-and sits alongside the [ICR](/cw-trainer/?tab=icr) and [Code
-Groups](/cw-trainer/?tab=code-groups) trainers in the [CW
-Trainer](/cw-trainer/?tab=icr). Get your practice group into a room and see
+and sits alongside the ICR and Code
+Groups trainers in the CW
+Trainer. Get your practice group into a room and see
 what happens to the energy.
 
 If your group plays it, I'd love to hear how it went, and I'd especially like

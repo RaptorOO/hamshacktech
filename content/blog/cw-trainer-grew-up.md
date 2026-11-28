@@ -9,7 +9,7 @@ featureimage: "img/blog/cw-trainer-grew-up/cw-trainer-keyer.png"
 showHero: false # see note in guides/vail-zoomer-zoom-setup.md
 ---
 
-When I first put [CW Trainer](https://hamshacktech.com/cw-trainer/) online, it did exactly two things: **Instant Character Recognition**, where a character plays and you hit the space bar the instant you know it, then type it, and **Code Groups**, where you hear a whole group of characters and type it from memory before the clock runs out.
+When I first put CW Trainer online, it did exactly two things: **Instant Character Recognition**, where a character plays and you hit the space bar the instant you know it, then type it, and **Code Groups**, where you hear a whole group of characters and type it from memory before the clock runs out.
 
 
 ![The CW Trainer Code Groups tab, with character boxes, Head Copy Mode, Start Session and Walk Mode buttons, tool settings and statistics](/img/blog/cw-trainer-grew-up/cw-trainer-code-groups.png)
@@ -65,7 +65,7 @@ Honestly, there are too many new features to do justice to in a single post, so 
 
 ## Try It and Tell the World
 
-Give all the new features in [CW Trainer](https://hamshacktech.com/cw-trainer/) a spin, especially a round of Jeopardy with your classmates. Then post your thoughts on your own social media: what you liked, what surprised you, and what you'd change. Tag it **#EvolveYourShack** and **#MorseCode** so others can find it. And if you're into building your own tools, come share them over on the Ham Radio Vibe subreddit.
+Give all the new features in CW Trainer a spin, especially a round of Jeopardy with your classmates. Then post your thoughts on your own social media: what you liked, what surprised you, and what you'd change. Tag it **#EvolveYourShack** and **#MorseCode** so others can find it. And if you're into building your own tools, come share them over on the Ham Radio Vibe subreddit.
 
 That's how CW Trainer got this far, and it's how it'll keep getting better.
 

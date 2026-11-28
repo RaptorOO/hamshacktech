@@ -9,7 +9,7 @@ featureimage: "img/blog/two-new-cw-training-tools/01-code-groups-trainer.png"
 showHero: false # see note in guides/vail-zoomer-zoom-setup.md
 ---
 
-I just published two new training tools over on the [CW Tools](/cw-tools/) page: the [CW ICR Trainer](https://cw.hamshacktech.com) and the [CW Code Groups Trainer](/cw-tools/code-groups-trainer/). Both are free, live right in your browser, and need zero install.
+I just published two new training tools over on the CW Tools page: the CW ICR Trainer and the CW Code Groups Trainer. Both are free, live right in your browser, and need zero install.
 
 They drill two different (and both essential) CW skills. The ICR Trainer works on Instant Character Recognition — hearing a character and knowing what it is immediately, instead of counting dits and dahs after the fact. The Code Groups Trainer works on head copy — listening to a group of two to five characters at speed and writing down what you heard only after it's done playing, which is a lot closer to how CW actually gets sent and received on the air than transcribing letter by letter as it comes in.
 
